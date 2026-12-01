@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #333;
+    color: white;
+    height: 90px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+}
+
+header > *{
+    border: 1px solid red;
+}
+
+header figure{
+    width: 20%;
+    display: flex;
+    padding-left: 10px;
+}
+
+header h1{
+    width: 40%;
+}
+
+header nav{
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+main{
+    background-color: #f6f1f1;
+    height: 620px;
+}
+
+footer{
+    background-color: #333;
+    height: 90px;
+}
+

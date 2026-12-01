@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubre Almeria</title>
+    <link rel="stylesheet" href="./css/estilo.css">
+</head>
+
+<body>
+    <header>
+        <h1>Descubre Almeria</h1>
+        <p>Una pagina sencilla para rodrigo y su almeria</p>
+        <nav>
+            <a href="#introduccion">Introducción</a>
+            <a href="#lugares">Lugares</a>
+            <a href="#comparativa">Informacion</a>
+            <a href="#Contacto">Contacto</a>
+            <a href="#Registro">Registro</a>
+
+        </nav>
+    </header>
+    <main class="contenedor">
+        <section id="introduccion">
+            <h2>Introducción</h2>
+            <p>Almeria combina playas, zonas deserticas, pueblos blancos y espacios naturales. En pocos kilometros
+                podemos pasar del Mar Mediterraneo</p>
+            <p>En esta pagina web veremos informacion sobre algunos lugares destacados. Puedes consultar tambien la web
+                de <a href="https://www.turismodealmeria.org">turismo Almeria</a></p>
+            <figure>
+                <!-- <img src="https://www.trestresnadia.fr/wp-content/uploads/2024/12/Decouverte-du-desert-de-Tabernas-en-Espagne-un-paysage-unique.png" alt=""> -->
+                <img src="./img/Las_Carcavas-44.jpg" alt="">
+                <img src="./img/Las_Carcavas-44.jpg" alt="">
+                <img src="./img/Las_Carcavas-44.jpg" alt="">
+                <img src="./img/Las_Carcavas-44.jpg" alt="">
+            </figure>
+        </section>
+        <section id="lugares">
+            <h2>Lugares Recomendados</h2>
+            <article>
+                <h3>Parque Natural de Cabo de Gata</h3>
+                <p>Es un espacio protegido de origen volcanico que destaca</p>
+                <h4>Que podemos hacer</h4>
+                <ul>
+                    <li>Visitar sus playas</li>
+                    <li>Recorrer senderos junto a la costa</li>
+                    <li>Conocer pueblos como San Jose o la Isleta del Moro</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Desierto Tabernas</h3>
+                <p>Es uno de los paisajes mas singulares de Europa y ha servido como escenario para numerosas peliculas.
+                </p>
+                <h4>Orden recomendado para la visita</h4>
+                <ol>
+                    <li>Consultar la prevision meteorologica</li>
+                    <li>Preparar agua y proteccion solar</li>
+                    <li>Elegir una ruta adaptada al grupo</li>
+                    <li>Realizar la visita evitando las horas de mas calor</li>
+                </ol>
+            </article>
+        </section>
+        <section id="Comparativa">
+            <article>
+                <h2>Comparativa de Lugares</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque quia excepturi dolores magni. Nisi
+                    facilis assumenda sit placeat nulla cumque aperiam voluptatem magni atque, dignissimos, illo odio
+                    consectetur labore officia?</p>
+
+                <table>
+                    <caption>Listado de poblaciones del Parque</caption>
+                    <thead>
+                        <tr>
+                            <td>Lugar</td>
+                            <td>Tipo de visita</td>
+                            <td>Duración</td>
+                            <td>Epoca recomendada</td>
+                            <td>Precio</td>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cabo de Gata</td>
+                            <td>Playa y naturaleza</td>
+                            <td>Un día</td>
+                            <td>Primavera y otoño</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Tabernas</td>
+                            <td>Desierto y senderismo</td>
+                            <td>Medio dia</td>
+                            <td>Otoño e invierno</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Mojacar</td>
+                            <td>Cultura</td>
+                            <td>Un dia</td>
+                            <td>Todo el año</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+
+        <section id="Registro">
+            <h2></h2>
+        </section>
+
+        <section id="Contacto">
+            <h2>Solicita informacion</h2>
+            <p>Completa este formulario para recibir info de la provincia</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <div id="Datos">
+                        <div id="nombre">
+                            <label for="">Introduce el Nombre</label>
+                            <input type="text" name="Nombre" id="nombre">
+                        </div>
+                        <div id="email">
+                            <label for="">Introduce el Correo</label>
+                            <input type="email" name="correo">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Datos del destino</legend>
+                    <div id="destino">
+                        <label for="">Seleccione el Destino</label>
+                        <select name="destino" id="">
+                            <option value="">Cabo de Gata</option>
+                            <option value="">Desierto de Tabernas</option>
+                            <option value="">Mojacar</option>
+                            <option value="">San Juan de los Terreros</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tipo de Actividad</legend>
+                    <div id="actividad">
+                        <div>
+                            <span>Playa</span>
+                            <input type="radio" name="actividad" value="playa">
+                        </div>
+
+                        <div>
+                            <label>Senderismo</label>
+                            <input type="radio" name="actividad" value="senderismo">
+                        </div>
+                        <div>
+                            <label>Cultura</label>
+                            <input type="radio" name="actividad" value="Cultura">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset id="acciones">
+                    <input type="submit">
+                    <input type="reset">
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+    <footer></footer>
+
+
+</body>
+
+</html>
